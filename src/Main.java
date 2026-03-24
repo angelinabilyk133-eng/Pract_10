@@ -34,6 +34,7 @@ public class Main {
         System.out.println("--- Task 3 Sorting Schedule ---");
         List<Event> sortedSchedule = new java.util.ArrayList<>(schedule);
 
+
         LambdaRefactorLab.sortMethodRef(sortedSchedule);
         EventLab.labels(sortedSchedule, Event::label).forEach(System.out::println);
 
