@@ -15,6 +15,7 @@ public class Main {
 
         List<Event> schedule = Arrays.asList(e1, e2, e3);
 
+
         System.out.println("Event 1: " + e1.label());
         System.out.println("Ends at: " + e1.end());
 
