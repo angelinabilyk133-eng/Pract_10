@@ -16,6 +16,7 @@ public class Event {
         this.track = track;
     }
 
+
     public LocalDateTime end() {
         return start.plusMinutes(durationMinutes);
     }

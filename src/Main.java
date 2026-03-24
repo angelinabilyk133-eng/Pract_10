@@ -25,6 +25,7 @@ public class Main {
         Predicate<Event> isLong = e -> e.getDurationMinutes() > 60;
 
 
+
         Predicate<Event> morningInformatics = isMorning.and(isInformatics);
         System.out.println("Morning Informatics Events");
         List<Event> filtered = EventLab.pick(schedule, morningInformatics);
