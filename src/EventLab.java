@@ -6,6 +6,7 @@ import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
 
+
 public class EventLab {
 
     public static List<Event> pick(List<Event> events, Predicate<Event> condition) {

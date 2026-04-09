@@ -15,6 +15,7 @@ public class Main {
 
         List<Event> schedule = Arrays.asList(e1, e2, e3);
 
+
         System.out.println("Event 1: " + e1.label());
         System.out.println("Ends at: " + e1.end());
 
@@ -22,6 +23,7 @@ public class Main {
         Predicate<Event> isMorning = e -> e.getStart().getHour() < 12;
         Predicate<Event> isInformatics = e -> "Informatics".equals(e.getTrack());
         Predicate<Event> isLong = e -> e.getDurationMinutes() > 60;
+
 
 
         Predicate<Event> morningInformatics = isMorning.and(isInformatics);
@@ -33,6 +35,7 @@ public class Main {
 
         System.out.println("--- Task 3 Sorting Schedule ---");
         List<Event> sortedSchedule = new java.util.ArrayList<>(schedule);
+
 
         LambdaRefactorLab.sortMethodRef(sortedSchedule);
         EventLab.labels(sortedSchedule, Event::label).forEach(System.out::println);

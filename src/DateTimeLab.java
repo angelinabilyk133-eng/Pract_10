@@ -9,6 +9,7 @@ public class DateTimeLab {
         return e.getStart().atZone(e.getZone()).toInstant();
     }
 
+
     public static long minutesBetween(Event a, Event b) {
         return Math.abs(Duration.between(toInstant(a), toInstant(b)).toMinutes());
     }

@@ -13,6 +13,7 @@ public class LambdaRefactorLab {
         });
     }
 
+
     public static void sortLambda(List<Event> events) {
         Collections.sort(events, (e1, e2) -> e1.getStart().compareTo(e2.getStart()));
     }
